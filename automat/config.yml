@@ -1,0 +1,11 @@
+title: "My Automated AI Blog"
+description: "24/7 AI-generated articles in my chosen niche"
+author: "Your Name"
+baseurl: "" # leave empty for root
+url: "https://YOUR_GITHUB_USERNAME.github.io"
+theme: minima
+markdown: kramdown
+paginate: 5
+paginate_path: "/page:num/"
+plugins:
+  - jekyll-paginate

@@ -1,0 +1,24 @@
+body {
+  font-family: Arial, sans-serif;
+  max-width: 750px;
+  margin: auto;
+  padding: 1rem;
+  line-height: 1.6;
+}
+
+h1, h2, h3 {
+  font-family: 'Helvetica Neue', sans-serif;
+}
+
+.post footer {
+  margin-top: 2rem;
+  font-size: 0.85em;
+  color: #555;
+}
+
+a {
+  color: #0073e6;
+}
+a:hover {
+  text-decoration: underline;
+}

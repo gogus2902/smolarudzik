@@ -1,0 +1,18 @@
+---
+layout: default
+title: "Home"
+---
+
+# Welcome to {{ site.title }}
+
+This site publishes new content automatically using AI and automation.
+
+## Latest Posts
+<ul>
+  {% for post in site.posts limit:10 %}
+    <li>
+      <a href="{{ post.url | relative_url }}">{{ post.title }}</a>
+      <small> - {{ post.date | date: "%B %d, %Y" }}</small>
+    </li>
+  {% endfor %}
+</ul>
